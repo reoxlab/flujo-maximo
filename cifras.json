@@ -1,0 +1,7 @@
+{
+  "flujo_coches_min": 81,
+  "calles_saturadas_corte": 10,
+  "capacidad_corte": 81,
+  "caminos_aumento": 17,
+  "capacidad_supuesta": "8–40 coches/min según tramo"
+}
